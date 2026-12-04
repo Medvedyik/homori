@@ -25,7 +25,7 @@ const KIND_META: Record<StepKind, { label: string; pill: string }> = {
     pill: 'bg-emerald-200 text-emerald-900 dark:bg-emerald-800/70 dark:text-emerald-200',
   },
   error: {
-    label: 'Останов',
+    label: 'Остановлено с ошибкой',
     pill: 'bg-red-100 text-red-800 dark:bg-red-900/60 dark:text-red-300',
   },
 };

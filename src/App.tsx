@@ -146,7 +146,7 @@ export default function App() {
             </p>
           </div>
           <div className="flex items-center gap-2">
-            <a
+            {/* <a
               href="./gomory-spa.zip"
               download="gomory-spa.zip"
               title="Скачать исходный проект в ZIP-архиве"
@@ -155,7 +155,7 @@ export default function App() {
             >
               <Download size={16} aria-hidden="true" />
               <span className="hidden sm:inline">Скачать проект</span>
-            </a>
+            </a> */}
             <ThemeToggle />
           </div>
         </div>
